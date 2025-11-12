@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Màn hình Đăng Nhập</title>
+</head>
+<body>
+    <div class="login-container">
+        <img src="avatar.png" alt="Avatar" class="avatar"> <!-- Thêm hình ảnh avatar -->
+        <!-- <h2>Đăng Nhập</h2> -->
+        <form id="loginForm">
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="password" id="password" placeholder="Mật Khẩu" required>
+            <button type="submit">Đăng Nhập</button>
+            <div id="error-message" class="error"></div>
+            <div class="bottom-container">
+                <div class="checkbox-container">
+                    <input type="checkbox" id="stayIn">
+                    <label for="stayIn">Stay in</label>
+                </div>
+                <div class="help-link">
+                    <a href="help.html">Need help?</a>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
